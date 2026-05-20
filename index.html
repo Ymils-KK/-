@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>光影瞬间 | 个人摄影作品集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">光影瞬间</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#gallery">作品</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">捕捉光影，定格瞬间</h1>
+      <p class="hero-subtitle">每一次快门，都是与世界的对话</p>
+      <a href="#gallery" class="hero-cta">浏览作品</a>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">作品集</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="landscape">风光</button>
+        <button class="filter-btn" data-filter="portrait">人像</button>
+        <button class="filter-btn" data-filter="street">街拍</button>
+        <button class="filter-btn" data-filter="nature">自然</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Photos injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section section" id="about">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-content">
+        <div class="about-image">
+          <img src="https://picsum.photos/seed/photographer/600/800" alt="摄影师肖像" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h3>你好，我是陈光影</h3>
+          <p>
+            一名热爱光影的自由摄影师，专注于风光、人像与街头摄影。
+            摄影于我，不仅是记录，更是对世界的理解与表达。
+          </p>
+          <p>
+            从2015年拿起第一台相机开始，我走过了无数城市与山川，
+            用镜头捕捉那些转瞬即逝的美丽。我相信每一束光都有它的故事，
+            每一个瞬间都值得被珍藏。
+          </p>
+          <div class="gear-list">
+            <h4>常用器材</h4>
+            <ul>
+              <li>Sony A7R V — 主力机身</li>
+              <li>FE 24-70mm f/2.8 GM II — 挂机镜头</li>
+              <li>FE 70-200mm f/2.8 GM II — 长焦</li>
+              <li>FE 35mm f/1.4 GM — 人文之眼</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section section" id="contact">
+    <div class="container">
+      <h2 class="section-title">联系我</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>期待与你合作</h3>
+          <p>无论你是品牌方、个人客户，还是同样热爱摄影的朋友，都欢迎与我联系。</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+              Instagram
+            </a>
+            <a href="#" class="social-link" title="500px">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="17" text-anchor="middle" font-size="10" font-weight="bold" fill="currentColor">5</text></svg>
+              500px
+            </a>
+            <a href="mailto:hello@example.com" class="social-link" title="Email">
+              <svg viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 6l10 7 10-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" placeholder="你的名字" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">留言</label>
+            <textarea id="message" rows="5" placeholder="说说你的想法..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">发送消息</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 光影瞬间. All rights reserved.</p>
+      <button class="back-to-top" id="backToTop" aria-label="返回顶部">↑</button>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <img src="" alt="" id="lightboxImg">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
